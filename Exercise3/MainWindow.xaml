@@ -1,0 +1,23 @@
+﻿<Window x:Class="Exercise3.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Exercise3"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="450">
+    <Grid>
+        <StackPanel HorizontalAlignment="Left">
+
+            <Viewbox Stretch="Uniform" Height="30" HorizontalAlignment="Left">
+                <CheckBox Content="Engine Off" IsThreeState="True"
+                    Checked="CHX_Engine_Checked"
+                    Unchecked="CHX_Engine_Unchecked"
+                    Indeterminate="CHX_Engine_Indeterminate"/>
+            </Viewbox>
+            <CheckBox x:Name="CHX_Audio" Content="Enable Audio" IsEnabled="False"/>
+            <CheckBox x:Name="CHX_Wipers" Content="Enable Wipers" IsEnabled="False"/>
+            <CheckBox x:Name="CHX_AC" Content="Enable AC" IsEnabled="False"/>
+        </StackPanel>
+    </Grid>
+</Window>
